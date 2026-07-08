@@ -1,0 +1,1 @@
+# portal_colletor_snmp_printers
